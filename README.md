@@ -19,23 +19,23 @@ Here are some of the technologies and languages I'm proficient in:
   <img src="https://skillicons.dev/icons?i=nextjs,react,js,tailwindcss,angular,bootstrap,svg"/>
 
 - **Backend Development:**<br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,java,python,express,dart,php,laravel,tensorflow"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,java,python,express"/>
 
 - **Database Management:**<br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,postgres"/>
 
 - **Programming Languages:**<br/>
   <img src="https://skillicons.dev/icons?i=c,cpp"/>
 
 - **Other Technologies:**<br/>
-  <img src="https://skillicons.dev/icons?i=flutter,github,git,linux,powershell,figma,postman,npm,wordpress,svg"/>
+  <img src="https://skillicons.dev/icons?i=github,git,linux,powershell,postman,npm,svg"/>
 
 - **Cybersecurity:**<br/>
   <img src="https://skillicons.dev/icons?i=kali,"/>
 ## 💼 Achievements
 
-- **First Hackathon Winner**: Awarded **First Prize** in **National Level Hackathon**for creating a fully functional **Student Learning Platform**.
-- **Second Hackathon Winner**: Awarded **First Prize** in for creating a fully functional **Fashion Ecommerce Platform using AI/ML**.
+- **First Hackathon Winner**: Awarded **First Prize** in **National Level Hackathon** for creating a fully functional **Student Learning Platform**.
+- **Second Hackathon Winner**: Awarded **First Prize** in for creating a fully functional **Fashion Ecommerce Platform with integrated AI/ML**.
 - **Innovative Projects**: I have created numerous projects that blend creativity and technology, making an impact in various domains.
 
 ## 🤝 Collaboration and Feedback
