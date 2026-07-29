@@ -150,32 +150,6 @@ Detection & classification · OCR & document AI · OpenCV pipelines · image pre
 - 🗄️ An **NL-SQL engine** that queries 20+ heterogeneous databases and thousands of tables with schema-aware reasoning
 - 📦 A **LoRA fine-tuned VLM** for cement warehouse inventory monitoring - stock tracking, anomaly detection, theft prevention
 
-<details>
-<summary><b>📜 Where I've been before this</b></summary>
-
-<br/>
-
-| Role | Company | When |
-|------|---------|------|
-| AI/ML Engineer | [Cybercom Creation](http://cybercom.co.in) - RAG systems & agentic workflows for Gujarat's live RERA real-estate platform | Jan 2026 – Mar 2026 |
-| Software Engineer | [Sampaarsh Technologies](http://sampaarsh.com) - React/Node/MySQL apps + C++/Qt diamond cutting & testing tools on AWS | Aug 2024 – Oct 2025 |
-| Teaching Assistant | [Darshan University](https://darshan.ac.in) - Web Dev, DSA, Graph Theory, Networks, ML · **500+ students graduated** | Dec 2023 – Sep 2025 |
-
-</details>
-
----
-
-## 🚀 Selected Work
-
-| Project | What it is | Stack |
-|---------|-----------|-------|
-| **Multi-Tenant AI Analytics Platform** | Multi-agent system for NL→SQL, query self-healing, retrieval, authz & AI summarization with tenant isolation | `FastAPI` `CrewAI` `gRPC` `ChromaDB` `Redis` |
-| **[aliveicon](https://www.npmjs.com/package/aliveicon)** ⭐ | Animated icon library - **1200+ icons**, zero setup, works in React / Vite / Next.js · [`code`](https://github.com/Hemang-patel-9/aliveicon) | `TypeScript` `Framer Motion` `Tailwind` |
-| **[Rajwadi Poshak](https://rajwadiposhak.vercel.app/)** 🏆 | AI-powered fashion e-commerce with smart recommendations - **1st place** hackathon · [`code`](https://github.com/Hemang-patel-9/TM020) | `Next.js` `TypeScript` `Radix` |
-| **[CyberXplained](https://cyberxplained.vercel.app/)** | Interactive cybersecurity learning - live command execution, attack simulations, encryption demos | `React` `TypeScript` `Framer Motion` |
-| **[The DevEchelons](https://devechelons.vercel.app)** | Competitive programming platform with a custom code editor · [`code`](https://github.com/Hemang-patel-9/devEchelons) | `Next.js` `MongoDB` `Tailwind` |
-| **[Academia Hub](https://github.com/Hemang-patel-9/academia_hub)** 🏆 | Skill-learning platform with certification, chat & video calls - **1st place**, national-level hackathon | `Angular` `Socket.io` `WebRTC` |
-
 ---
 
 ## 📊 GitHub Stats
