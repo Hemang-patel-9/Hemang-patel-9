@@ -2,22 +2,11 @@
 
 <div align="center">
 
-<a href="https://hemangbaldha.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64FFDA&center=true&vCenter=true&width=620&lines=I+take+RAG+systems+to+production.;LLM+agents+that+do+real+work.;Voice+AI+that+listens+and+talks+back.;Fine-tuned+vision+models+watching+real+warehouses." alt="What I build" />
-</a>
+<a href="https://hemangbaldha.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64FFDA&center=true&vCenter=true&width=620&height=50&lines=I+take+RAG+systems+to+production.;LLM+agents+that+do+real+work.;Voice+AI+that+listens+and+talks+back.;Fine-tuned+vision+models+watching+real+warehouses." width="620" height="50" alt="What I build" /></a>
 
-<br/>
+<a href="https://hemangbaldha.com"><img src="https://img.shields.io/badge/Portfolio-0A1B2A?style=for-the-badge&logo=vercel&logoColor=64FFDA" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/hemang-baldha-b75a0b257"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://medium.com/@hemang9705"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a> <a href="https://www.codeforces.com/profile/hemang9705"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a> <a href="mailto:hemang9705@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<a href="https://hemangbaldha.com"><img src="https://img.shields.io/badge/Portfolio-0A1B2A?style=for-the-badge&logo=vercel&logoColor=64FFDA" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/hemang-baldha-b75a0b257"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://medium.com/@hemang9705"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="https://www.codeforces.com/profile/hemang9705"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-<a href="mailto:hemang9705@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Hemang-patel-9&label=Profile%20views&color=64ffda&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Hemang-patel-9?label=Followers&style=flat-square&color=64ffda" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=Hemang-patel-9&label=Profile%20views&color=64ffda&style=flat-square" alt="Profile views" /> <img src="https://img.shields.io/github/followers/Hemang-patel-9?label=Followers&style=flat-square&color=64ffda" alt="Followers" />
 
 </div>
 
@@ -107,36 +96,27 @@ Detection & classification · OCR & document AI · OpenCV pipelines · image pre
 
 **AI / ML**
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv" height="48" />
-<br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" />
-<img src="https://img.shields.io/badge/Whisper-000000?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv" height="48" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV" />
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" /> <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI" /> <img src="https://img.shields.io/badge/Whisper-000000?style=flat-square&logo=openai&logoColor=white" alt="Whisper" />
 
 **Vector & Data**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase" height="48" />
-<br/>
-<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square&logo=chromadb&logoColor=white" />
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" />
-<img src="https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase" height="48" alt="PostgreSQL, MySQL, MongoDB, Redis, Firebase" />
+
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white" alt="Pinecone" /> <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square&logo=chromadb&logoColor=white" alt="ChromaDB" /> <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake" /> <img src="https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MSSQL" />
 
 **Backend & Serving**
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,docker,aws,linux" height="48" />
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,docker,aws,linux" height="48" alt="FastAPI, Node.js, Express, Docker, AWS, Linux" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,angular" height="48" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,angular" height="48" alt="Next.js, React, TypeScript, JavaScript, Tailwind, Angular" />
 
 **Languages & Tools**
 
-<img src="https://skillicons.dev/icons?i=cpp,c,java,git,github,postman,vercel,kali" height="48" />
+<img src="https://skillicons.dev/icons?i=cpp,c,java,git,github,postman,vercel,kali" height="48" alt="C++, C, Java, Git, GitHub, Postman, Vercel, Kali" />
 
 </div>
 
@@ -160,8 +140,9 @@ I write about RAG in production, agent design, and the things that break at scal
 <!-- BLOG-POST-LIST:END -->
 
 <div align="center">
-<a href="https://medium.com/@hemang9705"><img src="https://img.shields.io/badge/Read%20on%20Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="https://hemangbaldha.com/blogs"><img src="https://img.shields.io/badge/Blog%20on%20my%20site-0A1B2A?style=for-the-badge&logo=hashnode&logoColor=64FFDA" alt="Blog" /></a>
+
+<a href="https://medium.com/@hemang9705"><img src="https://img.shields.io/badge/Read%20on%20Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a> <a href="https://hemangbaldha.com/blogs"><img src="https://img.shields.io/badge/Blog%20on%20my%20site-0A1B2A?style=for-the-badge&logo=hashnode&logoColor=64FFDA" alt="Blog" /></a>
+
 </div>
 
 ---
@@ -182,16 +163,9 @@ I'm open to new opportunities and my inbox is always open - a question, a role, 
 
 <div align="center">
 
-<a href="mailto:hemang9705@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-64FFDA?style=for-the-badge&logo=minutemailer&logoColor=0A1B2A" alt="Email" /></a>
-<a href="https://hemangbaldha.com/resume.pdf"><img src="https://img.shields.io/badge/Résumé-0A1B2A?style=for-the-badge&logo=readdotcv&logoColor=64FFDA" alt="Resume" /></a>
+<a href="mailto:hemang9705@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-64FFDA?style=for-the-badge&logo=minutemailer&logoColor=0A1B2A" alt="Email" /></a> <a href="https://hemangbaldha.com/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-0A1B2A?style=for-the-badge&logo=readdotcv&logoColor=64FFDA" alt="Resume" /></a>
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/hemang-baldha-b75a0b257"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/hemang_patel__"><img src="https://skillicons.dev/icons?i=instagram" height="42" alt="Instagram" /></a>
-<a href="https://x.com/hemang9705"><img src="https://skillicons.dev/icons?i=twitter" height="42" alt="X" /></a>
-<a href="https://www.cloudskillsboost.google/public_profiles/a5f89d3d-d437-4306-bf24-909d9acc3ddd"><img src="https://skillicons.dev/icons?i=gcp" height="42" alt="Google Cloud" /></a>
-<a href="https://github.com/Hemang-patel-9"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/hemang-baldha-b75a0b257"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn" /></a> <a href="https://www.instagram.com/hemang_patel__"><img src="https://skillicons.dev/icons?i=instagram" height="42" alt="Instagram" /></a> <a href="https://x.com/hemang9705"><img src="https://skillicons.dev/icons?i=twitter" height="42" alt="X" /></a> <a href="https://www.cloudskillsboost.google/public_profiles/a5f89d3d-d437-4306-bf24-909d9acc3ddd"><img src="https://skillicons.dev/icons?i=gcp" height="42" alt="Google Cloud" /></a> <a href="https://github.com/Hemang-patel-9"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /></a>
 
 </div>
 
