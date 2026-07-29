@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://hemangbaldha.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64FFDA&center=true&vCenter=true&width=620&height=50&lines=I+take+RAG+systems+to+production.;LLM+agents+that+do+real+work.;Voice+AI+that+listens+and+talks+back.;Fine-tuned+vision+models+watching+real+warehouses." width="620" height="50" alt="What I build" /></a>
+<a href="https://hemangbaldha.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64FFDA&center=true&vCenter=true&width=620&height=50&lines=I+take+RAG+systems+to+production.;LLM+agents+that+do+real+work.;Voice+AI+that+listens+and+talks+back.;Fine-tuned+vision+models+watching+warehouses." width="620" height="50" alt="What I build" /></a>
 
 <table>
 <tr>
