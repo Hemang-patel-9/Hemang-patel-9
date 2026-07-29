@@ -4,13 +4,17 @@
 
 <a href="https://hemangbaldha.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64FFDA&center=true&vCenter=true&width=620&height=50&lines=I+take+RAG+systems+to+production.;LLM+agents+that+do+real+work.;Voice+AI+that+listens+and+talks+back.;Fine-tuned+vision+models+watching+real+warehouses." width="620" height="50" alt="What I build" /></a>
 
-<p align="center">
-  <a href="https://hemangbaldha.com"><img src="https://img.shields.io/badge/Portfolio-0A1B2A?style=for-the-badge&logo=vercel&logoColor=64FFDA"></a>
-  <a href="https://www.linkedin.com/in/hemang-baldha-b75a0b257"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://medium.com/@hemang9705"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
-  <a href="https://www.codeforces.com/profile/hemang9705"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"></a>
-  <a href="mailto:hemang9705@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+<div>
+  <table>
+    <tr>
+      <td><a href="https://hemangbaldha.com"><img src="https://img.shields.io/badge/Portfolio-0A1B2A?style=for-the-badge&logo=vercel&logoColor=64FFDA" alt="Portfolio" />
+      </a></td>
+<td><a href="https://www.linkedin.com/in/hemang-baldha-b75a0b257"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a></td>
+<td><a href="https://medium.com/@hemang9705"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a></td>
+<td><a href="https://www.codeforces.com/profile/hemang9705"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a></td>
+<td><a href="mailto:hemang9705@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></td>
+</tr></table>
+</div>
 
 <img src="https://komarev.com/ghpvc/?username=Hemang-patel-9&label=Profile%20views&color=64ffda&style=flat-square" alt="Profile views" /> <img src="https://img.shields.io/github/followers/Hemang-patel-9?label=Followers&style=flat-square&color=64ffda" alt="Followers" />
 
