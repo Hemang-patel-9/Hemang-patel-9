@@ -25,9 +25,9 @@
 
 ## `whoami`
 
-I'm an **AI Engineer** with 2 years of experience building intelligent systems that make it to production — not just notebooks.
+I'm an **AI Engineer** with 2 years of experience building intelligent systems that make it to production - not just notebooks.
 
-I care about the unglamorous parts that make AI actually work: **retrieval quality, latency budgets, evals, and clean data.** My day-to-day is production RAG, LLM integrations and agentic workflows, and voice & audio pipelines — rounded out by fine-tuning and computer vision.
+I care about the unglamorous parts that make AI actually work: **retrieval quality, latency budgets, evals, and clean data.** My day-to-day is production RAG, LLM integrations and agentic workflows, and voice & audio pipelines - rounded out by fine-tuning and computer vision.
 
 ```python
 hemang = {
@@ -46,7 +46,7 @@ hemang = {
 
 | 🧠 | 🏆 | 🎓 | 📦 |
 |:--:|:--:|:--:|:--:|
-| **2+ yrs** building AI systems | **2×** hackathon wins — 1st place | **500+** students taught | **1200+** icons shipped on npm |
+| **2+ yrs** building AI systems | **2×** hackathon wins - 1st place | **500+** students taught | **1200+** icons shipped on npm |
 
 </div>
 
@@ -144,11 +144,11 @@ Detection & classification · OCR & document AI · OpenCV pipelines · image pre
 
 ## 🔨 Currently Building
 
-> **AI/ML Engineer @ [Atlasml.ai](https://atlasml.ai)** — April 2026 → Present
+> **AI/ML Engineer @ [Atlasml.ai](https://atlasml.ai)** - April 2026 → Present
 
-- 🏗️ Architecting a **multi-tenant AI platform** — RAG, vector DBs, agentic orchestration, memory systems, and tool integrations
+- 🏗️ Architecting a **multi-tenant AI platform** - RAG, vector DBs, agentic orchestration, memory systems, and tool integrations
 - 🗄️ An **NL-SQL engine** that queries 20+ heterogeneous databases and thousands of tables with schema-aware reasoning
-- 📦 A **LoRA fine-tuned VLM** for cement warehouse inventory monitoring — stock tracking, anomaly detection, theft prevention
+- 📦 A **LoRA fine-tuned VLM** for cement warehouse inventory monitoring - stock tracking, anomaly detection, theft prevention
 
 <details>
 <summary><b>📜 Where I've been before this</b></summary>
@@ -157,9 +157,9 @@ Detection & classification · OCR & document AI · OpenCV pipelines · image pre
 
 | Role | Company | When |
 |------|---------|------|
-| AI/ML Engineer | [Cybercom Creation](http://cybercom.co.in) — RAG systems & agentic workflows for Gujarat's live RERA real-estate platform | Jan 2026 – Mar 2026 |
-| Software Engineer | [Sampaarsh Technologies](http://sampaarsh.com) — React/Node/MySQL apps + C++/Qt diamond cutting & testing tools on AWS | Aug 2024 – Oct 2025 |
-| Teaching Assistant | [Darshan University](https://darshan.ac.in) — Web Dev, DSA, Graph Theory, Networks, ML · **500+ students graduated** | Dec 2023 – Sep 2025 |
+| AI/ML Engineer | [Cybercom Creation](http://cybercom.co.in) - RAG systems & agentic workflows for Gujarat's live RERA real-estate platform | Jan 2026 – Mar 2026 |
+| Software Engineer | [Sampaarsh Technologies](http://sampaarsh.com) - React/Node/MySQL apps + C++/Qt diamond cutting & testing tools on AWS | Aug 2024 – Oct 2025 |
+| Teaching Assistant | [Darshan University](https://darshan.ac.in) - Web Dev, DSA, Graph Theory, Networks, ML · **500+ students graduated** | Dec 2023 – Sep 2025 |
 
 </details>
 
@@ -170,11 +170,11 @@ Detection & classification · OCR & document AI · OpenCV pipelines · image pre
 | Project | What it is | Stack |
 |---------|-----------|-------|
 | **Multi-Tenant AI Analytics Platform** | Multi-agent system for NL→SQL, query self-healing, retrieval, authz & AI summarization with tenant isolation | `FastAPI` `CrewAI` `gRPC` `ChromaDB` `Redis` |
-| **[aliveicon](https://www.npmjs.com/package/aliveicon)** ⭐ | Animated icon library — **1200+ icons**, zero setup, works in React / Vite / Next.js · [`code`](https://github.com/Hemang-patel-9/aliveicon) | `TypeScript` `Framer Motion` `Tailwind` |
-| **[Rajwadi Poshak](https://rajwadiposhak.vercel.app/)** 🏆 | AI-powered fashion e-commerce with smart recommendations — **1st place** hackathon · [`code`](https://github.com/Hemang-patel-9/TM020) | `Next.js` `TypeScript` `Radix` |
-| **[CyberXplained](https://cyberxplained.vercel.app/)** | Interactive cybersecurity learning — live command execution, attack simulations, encryption demos | `React` `TypeScript` `Framer Motion` |
+| **[aliveicon](https://www.npmjs.com/package/aliveicon)** ⭐ | Animated icon library - **1200+ icons**, zero setup, works in React / Vite / Next.js · [`code`](https://github.com/Hemang-patel-9/aliveicon) | `TypeScript` `Framer Motion` `Tailwind` |
+| **[Rajwadi Poshak](https://rajwadiposhak.vercel.app/)** 🏆 | AI-powered fashion e-commerce with smart recommendations - **1st place** hackathon · [`code`](https://github.com/Hemang-patel-9/TM020) | `Next.js` `TypeScript` `Radix` |
+| **[CyberXplained](https://cyberxplained.vercel.app/)** | Interactive cybersecurity learning - live command execution, attack simulations, encryption demos | `React` `TypeScript` `Framer Motion` |
 | **[The DevEchelons](https://devechelons.vercel.app)** | Competitive programming platform with a custom code editor · [`code`](https://github.com/Hemang-patel-9/devEchelons) | `Next.js` `MongoDB` `Tailwind` |
-| **[Academia Hub](https://github.com/Hemang-patel-9/academia_hub)** 🏆 | Skill-learning platform with certification, chat & video calls — **1st place**, national-level hackathon | `Angular` `Socket.io` `WebRTC` |
+| **[Academia Hub](https://github.com/Hemang-patel-9/academia_hub)** 🏆 | Skill-learning platform with certification, chat & video calls - **1st place**, national-level hackathon | `Angular` `Socket.io` `WebRTC` |
 
 ---
 
@@ -211,17 +211,17 @@ I write about RAG in production, agent design, and the things that break at scal
 
 ## 🏅 Achievements & Certifications
 
-- 🥇 **1st Place — National Level Hackathon** for *Academia Hub*, a student learning & certification platform. My first hackathon.
-- 🥇 **1st Place — Hackathon** for *Rajwadi Poshak*, an AI/ML-powered fashion e-commerce platform. Earned prizes and internship offers.
-- 📦 **Published on npm** — [`aliveicon`](https://www.npmjs.com/package/aliveicon), an animated icon library with 1200+ icons.
+- 🥇 **1st Place - National Level Hackathon** for *Academia Hub*, a student learning & certification platform. My first hackathon.
+- 🥇 **1st Place - Hackathon** for *Rajwadi Poshak*, an AI/ML-powered fashion e-commerce platform. Earned prizes and internship offers.
+- 📦 **Published on npm** - [`aliveicon`](https://www.npmjs.com/package/aliveicon), an animated icon library with 1200+ icons.
 - 🎓 **Taught 500+ students** across Web Development, DSA, Graph Theory, Computer Networks and Machine Learning as a university TA.
-- ☁️ **[Google Cloud Skills Boost](https://www.cloudskillsboost.google/public_profiles/a5f89d3d-d437-4306-bf24-909d9acc3ddd)** — public learning profile.
+- ☁️ **[Google Cloud Skills Boost](https://www.cloudskillsboost.google/public_profiles/a5f89d3d-d437-4306-bf24-909d9acc3ddd)** - public learning profile.
 
 ---
 
 ## 🤝 Let's build something intelligent
 
-I'm open to new opportunities and my inbox is always open — a question, a role, or just to say hi.
+I'm open to new opportunities and my inbox is always open - a question, a role, or just to say hi.
 
 <div align="center">
 
