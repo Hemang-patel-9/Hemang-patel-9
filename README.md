@@ -152,23 +152,6 @@ Detection & classification · OCR & document AI · OpenCV pipelines · image pre
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hemang-patel-9&show_icons=true&count_private=true&hide_border=true&bg_color=0A1B2A&title_color=64FFDA&text_color=CCD6F6&icon_color=64FFDA" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=Hemang-patel-9&hide_border=true&background=0A1B2A&stroke=1F6FEB&ring=64FFDA&fire=64FFDA&currStreakLabel=64FFDA&sideLabels=CCD6F6&currStreakNum=CCD6F6&sideNums=CCD6F6&dates=8892B0" alt="GitHub streak" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemang-patel-9&layout=compact&langs_count=8&hide_border=true&bg_color=0A1B2A&title_color=64FFDA&text_color=CCD6F6" alt="Top languages" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Hemang-patel-9&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hemang-patel-9&bg_color=0A1B2A&color=CCD6F6&line=64FFDA&point=E6F1FF&area=true&hide_border=true" alt="Contribution graph" width="98%" />
-
-</div>
-
----
-
 ## ✍️ Writing
 
 I write about RAG in production, agent design, and the things that break at scale.
