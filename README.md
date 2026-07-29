@@ -4,17 +4,15 @@
 
 <a href="https://hemangbaldha.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64FFDA&center=true&vCenter=true&width=620&height=50&lines=I+take+RAG+systems+to+production.;LLM+agents+that+do+real+work.;Voice+AI+that+listens+and+talks+back.;Fine-tuned+vision+models+watching+real+warehouses." width="620" height="50" alt="What I build" /></a>
 
-<div>
-  <table>
-    <tr>
-      <td><a href="https://hemangbaldha.com"><img src="https://img.shields.io/badge/Portfolio-0A1B2A?style=for-the-badge&logo=vercel&logoColor=64FFDA" alt="Portfolio" />
-      </a></td>
+<table>
+<tr>
+<td><a href="https://hemangbaldha.com"><img src="https://img.shields.io/badge/Portfolio-0A1B2A?style=for-the-badge&logo=vercel&logoColor=64FFDA" alt="Portfolio" /></a></td>
 <td><a href="https://www.linkedin.com/in/hemang-baldha-b75a0b257"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a></td>
 <td><a href="https://medium.com/@hemang9705"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a></td>
 <td><a href="https://www.codeforces.com/profile/hemang9705"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a></td>
 <td><a href="mailto:hemang9705@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></td>
-</tr></table>
-</div>
+</tr>
+</table>
 
 <img src="https://komarev.com/ghpvc/?username=Hemang-patel-9&label=Profile%20views&color=64ffda&style=flat-square" alt="Profile views" /> <img src="https://img.shields.io/github/followers/Hemang-patel-9?label=Followers&style=flat-square&color=64ffda" alt="Followers" />
 
@@ -106,11 +104,11 @@ Detection & classification · OCR & document AI · OpenCV pipelines · image pre
 <table>
 <tr>
 <td align="right" valign="middle"><b>AI&nbsp;/&nbsp;ML</b></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv" height="44" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV" /><br/><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" /> <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI" /> <img src="https://img.shields.io/badge/Whisper-000000?style=flat-square&logo=openai&logoColor=white" alt="Whisper" /></td>
+<td valign="middle"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv" height="44" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV" /><table><tr><td><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /></td><td><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" /></td><td><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></td><td><img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" /></td><td><img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI" /></td><td><img src="https://img.shields.io/badge/Whisper-000000?style=flat-square&logo=openai&logoColor=white" alt="Whisper" /></td></tr></table></td>
 </tr>
 <tr>
 <td align="right" valign="middle"><b>Vector&nbsp;&amp;&nbsp;Data</b></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase" height="44" alt="PostgreSQL, MySQL, MongoDB, Redis, Firebase" /><br/><img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white" alt="Pinecone" /> <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square&logo=chromadb&logoColor=white" alt="ChromaDB" /> <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake" /> <img src="https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MSSQL" /></td>
+<td valign="middle"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase" height="44" alt="PostgreSQL, MySQL, MongoDB, Redis, Firebase" /><table><tr><td><img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /></td><td><img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white" alt="Pinecone" /></td><td><img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square&logo=chromadb&logoColor=white" alt="ChromaDB" /></td><td><img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake" /></td><td><img src="https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MSSQL" /></td></tr></table></td>
 </tr>
 <tr>
 <td align="right" valign="middle"><b>Backend&nbsp;&amp;&nbsp;Serving</b></td>
