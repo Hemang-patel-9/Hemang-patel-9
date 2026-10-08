@@ -185,6 +185,6 @@ I'm open to new opportunities and my inbox is always open - a question, a role, 
 <td align="center"><a href="https://github.com/Hemang-patel-9"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /></a></td>
 </tr>
 </table>
-</div>
+</div> 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:64FFDA,50:112240,100:0A1B2A&height=120&section=footer" width="100%" />
